@@ -1,0 +1,7 @@
+google-generativeai
+python-dotenv
+streamlit
+psycopg2-binary
+plotly
+pandas
+numpy
